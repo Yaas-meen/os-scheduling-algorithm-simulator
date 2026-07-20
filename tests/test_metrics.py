@@ -1,6 +1,6 @@
-import pandas as pd
 from src.metrics import compute_metrics, summarize
 
+import pandas as pd
 
 def test_compute_metrics_basic():
     df = pd.DataFrame({

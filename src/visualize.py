@@ -58,7 +58,7 @@ def metrics_comparison_bar(summary_dict: dict, title: str = "Algorithm Compariso
 
     ax.set_title(title, pad=15)
     ax.set_ylabel("Time Units")
-    ax.tick_params(axis='x', rotation=0)
+    ax.set_xticklabels(ax.get_xticklabels(), rotation=15, ha='right')    
     ax.grid(axis='y', linestyle='--', alpha=0.7, zorder=0)
     ax.legend(title="Algorithms", loc='upper left', bbox_to_anchor=(1, 1))
 
